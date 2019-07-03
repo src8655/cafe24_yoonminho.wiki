@@ -3,6 +3,7 @@
 
 ## 2. ERD
 ![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/er.JPG)
+![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/er2.JPG)
 
 ## 명세서/시퀀스다이어그램
     □ 유스케이스명 : 회원가입
