@@ -5,7 +5,7 @@
 ![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/er.JPG)
 ![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/er_en.JPG)
 
-## 명세서/시퀀스다이어그램
+## 3. 명세서/시퀀스다이어그램
     □ 유스케이스명 : 회원가입
     □ 액터명 : 고객(비회원)
     □ 유스케이스 개요 및 설명 : 쇼핑몰에 회원 가입하는 유스케이스 시나리오이다.
