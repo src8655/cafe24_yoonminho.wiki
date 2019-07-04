@@ -1,13 +1,38 @@
 ## 1. 유스케이스 다이어그램
 ![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/use.PNG)
 
-## 2. ERD
+## 2. ERD(MariaDB)
 ### 논리
 ![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/err.PNG)
 ### 물리
 ![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/err_en.PNG)
 
-## 3. 명세서/시퀀스다이어그램
+## 3. 암호화 계획(MariaDB)
+- 비밀번호 암호화
+    - MariaDB에서 제공하는 SHA-256 함수를 사용할 계획
+    - 대상 : 
+        - 회원TABLE의 비밀번호
+        - 비회원TABLE의 비회원 비밀번호
+
+>
+    SELECT SHA2('비밀번호', 256);
+>
+
+- 개인정보 암호화
+    - MariaDB에서 제공하는 AES-128 함수를 사용할 계획
+    - 대상 : 
+        - 회원TABLE의 아이디, 이름, 연락처, 이메일, 우편번호, 주소
+        - 비회원TABLE의 비회원 이름, 연락처
+        - 주문TABLE의 받는사람 이름, 연락처, 우편번호, 주소
+    - 컬럼의 데이터 타입은 Mysql 문서에서 권장하는 BLOB으로 설정
+
+>
+    SELECT AES_ENCRYPT('개인정보', '키값');			# AES암호화
+    SELECT AES_DECRYPT('AES암호화된개인정보', '키값');	# AES복호화
+>
+
+
+## 4. 명세서/시퀀스다이어그램
     □ 유스케이스명 : 회원가입
     □ 액터명 : 고객(비회원)
     □ 유스케이스 개요 및 설명 : 쇼핑몰에 회원 가입하는 시나리오이다.
