@@ -2,8 +2,8 @@
 ![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/use.JPG)
 
 ## 2. ERD
-![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/er.JPG)
-![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/er_en.JPG)
+![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/err.JPG)
+![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/err_en.JPG)
 
 ## 3. 명세서/시퀀스다이어그램
     □ 유스케이스명 : 회원가입
