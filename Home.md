@@ -1,11 +1,11 @@
 ## 1. 유스케이스 다이어그램
-![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/use.JPG)
+![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/use.PNG)
 
 ## 2. ERD
 ### 논리
-![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/err.JPG)
+![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/er.PNG)
 ### 물리
-![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/err_en.JPG)
+![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/er_en.PNG)
 
 ## 3. 명세서/시퀀스다이어그램
     □ 유스케이스명 : 회원가입
@@ -31,7 +31,7 @@
     ▶ 회원정보 입력항목 중 입력하지 않은 항목이 있을 경우 오류메시지와 재입력을 요청한다.
     ▶ 아이디 중복 체크를 하지 않았거나 중복된 아이디일 경우 오류메시지와 재입력을 요청한다.
 
-![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/1_%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85.JPG)
+![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/1_%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85.PNG)
 
 
 ***
@@ -49,7 +49,7 @@
     (5) 상품의 상세 정보 화면을 요청한다(시스템)
     - 선택 흐름
 
-![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/2_%20%EC%83%81%ED%92%88%EB%AA%A9%EB%A1%9D%EC%A1%B0%ED%9A%8C.JPG)
+![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/2_%20%EC%83%81%ED%92%88%EB%AA%A9%EB%A1%9D%EC%A1%B0%ED%9A%8C.PNG)
 
 
 ***
@@ -72,7 +72,7 @@
     - 선택 흐름
     ▶ 검색어를 입력하지 않았을 경우 오류메시지를 보여준다.
 
-![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/3_%EC%83%81%ED%92%88%EA%B2%80%EC%83%89.JPG)
+![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/3_%EC%83%81%ED%92%88%EA%B2%80%EC%83%89.PNG)
 
 
 ***
@@ -91,7 +91,7 @@
     (5) 고객이 원하는 경우 옵션과 수량을 선택하여 바로 상품주문을 요청한다(액터)
     - 선택 흐름
 
-![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/4_%EC%83%81%ED%92%88%EC%83%81%EC%84%B8%EC%A1%B0%ED%9A%8C.JPG)
+![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/4_%EC%83%81%ED%92%88%EC%83%81%EC%84%B8%EC%A1%B0%ED%9A%8C.PNG)
 
 
 ***
@@ -119,7 +119,7 @@
     ▶ 장바구니에 담았던 상품의 판매가 중단되었을 경우 장바구니에서 제외시킨다.
     ▶ 수정하려는 수량이 상품의 재고보다 많으면 오류메시지와 재입력 요청을 한다.
 
-![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/5_%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88%EA%B4%80%EB%A6%AC.JPG)
+![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/5_%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88%EA%B4%80%EB%A6%AC.PNG)
 
 
 ***
@@ -146,7 +146,7 @@
     ▶ 상품재고가 부족하거나 판매중인 상품이 아닌 경우 오류메시지를 보여준다.
     ▶ 인증에 실패했을 경우 오류메시지를 보여주고 성공할 때까지 주문을 못하도록 한다.
 
-![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/6_%EC%83%81%ED%92%88%EC%A3%BC%EB%AC%B8.JPG)
+![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/6_%EC%83%81%ED%92%88%EC%A3%BC%EB%AC%B8.PNG)
 
 
 ***
@@ -181,7 +181,7 @@
     ▶ 수취확인을 하면 배송완료로 상태가 변경된다.
     ▶ 비회원이 주문번호를 잊어버렸으면 주문시 입력했던 이름, 전화번호, 비밀번호로 주문번호를 찾을 수 있다.
 
-![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/7_%EC%A3%BC%EB%AC%B8%EB%82%B4%EC%97%AD.JPG)
+![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/7_%EC%A3%BC%EB%AC%B8%EB%82%B4%EC%97%AD.PNG)
 
 
 ***
@@ -214,7 +214,7 @@
     ▶ 상품옵션이 없을 경우 상품상태를 진열로 바꿀 수 없다.
     (상품옵션이 필요없는 상품일 경우 상품옵션을 입력할 때 세부옵션을 입력하지 않고 재고량만 입력해주면 된다.)
 
-![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/8_%EC%83%81%ED%92%88%EA%B4%80%EB%A6%AC.JPG)
+![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/8_%EC%83%81%ED%92%88%EA%B4%80%EB%A6%AC.PNG)
 
 
 ***
@@ -246,7 +246,7 @@
     ▶ 1차 세부옵션 없이 2차 세부옵션을 추가하려고 할 때 오류메시지를 보여주고 재입력 요청한다.
     ▶ 1차 세부옵션과 2차 세부옵션을 선택하지 않고 재고량만 입력하면 단일제품으로 등록한다.
 
-![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/9_%EC%98%B5%EC%85%98%EA%B4%80%EB%A6%AC.JPG)
+![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/9_%EC%98%B5%EC%85%98%EA%B4%80%EB%A6%AC.PNG)
 
 
 ***
@@ -272,7 +272,7 @@
     - 선택 흐름
     ▶ 관리자가 아닌 경우 오류메시지와 메인 페이지로 리다이렉트 시킨다.
 
-![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/10_%EA%B3%A0%EA%B0%9D%EA%B4%80%EB%A6%AC.JPG)
+![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/10_%EA%B3%A0%EA%B0%9D%EA%B4%80%EB%A6%AC.PNG)
 
 
 ***
@@ -306,7 +306,7 @@
     ▶ 카테고리명을 입력하지 않고 등록 시 오류메시지를 보여준다.
     ▶ 카테고리 삭제 시 카테고리에 속한 상품이 존재 할 경우 오류메시지를 보여준다.
 
-![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/11_%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EA%B4%80%EB%A6%AC.JPG)
+![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/11_%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EA%B4%80%EB%A6%AC.PNG)
 
 
 ***
@@ -332,4 +332,4 @@
     - 선택 흐름
     ▶ 관리자가 아닌 경우 오류메시지와 메인 페이지로 리다이렉트 시킨다.
 
-![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/12_%EC%A3%BC%EB%AC%B8%EA%B4%80%EB%A6%AC.JPG)
+![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/12_%EC%A3%BC%EB%AC%B8%EA%B4%80%EB%A6%AC.PNG)
