@@ -49,7 +49,7 @@
     (5) 상품의 상세 정보 화면을 요청한다(시스템)
     - 선택 흐름
 
-![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/2_%20%EC%83%81%ED%92%88%EB%AA%A9%EB%A1%9D%EC%A1%B0%ED%9A%8C.PNG)
+![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/2_%EC%83%81%ED%92%88%EB%AA%A9%EB%A1%9D%EC%A1%B0%ED%9A%8C.PNG)
 
 
 ***
