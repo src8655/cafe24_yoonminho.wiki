@@ -3,9 +3,9 @@
 
 ## 2. ERD
 ### 논리
-![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/er.PNG)
+![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/err.PNG)
 ### 물리
-![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/er_en.PNG)
+![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/err_en.PNG)
 
 ## 3. 명세서/시퀀스다이어그램
     □ 유스케이스명 : 회원가입
