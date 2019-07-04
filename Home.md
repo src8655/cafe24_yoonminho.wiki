@@ -2,7 +2,9 @@
 ![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/use.JPG)
 
 ## 2. ERD
+### 논리
 ![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/err.JPG)
+### 물리
 ![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/err_en.JPG)
 
 ## 3. 명세서/시퀀스다이어그램
