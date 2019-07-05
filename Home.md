@@ -371,4 +371,4 @@
     - 선택 흐름
     ▶ 관리자가 아닌 경우 오류메시지와 메인 페이지로 리다이렉트 시킨다.
 
-![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/12_%EC%A3%BC%EB%AC%B8%EA%B4%80%EB%A6%AC.PNG)
+![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/12_%EC%A3%BC%EB%AC%B8%EA%B4%80%EB%A6%AC2.PNG)
