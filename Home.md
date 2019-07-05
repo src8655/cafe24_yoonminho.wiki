@@ -8,9 +8,9 @@
 
 ## 2. ERD(MariaDB)
 ### 논리
-![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/er_final.PNG)
+![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/er_final2.PNG)
 ### 물리
-![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/er_en_final.PNG)
+![](https://raw.githubusercontent.com/src8655/cafe24_yoonminho/master/img/er_en_final2.PNG)
 
 ## 3. 암호화 계획(MariaDB)
 - 비밀번호 암호화
